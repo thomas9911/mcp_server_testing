@@ -1,5 +1,6 @@
 defmodule McpServerTestingTest do
   use ExUnit.Case
+
   doctest McpServerTesting
 
   test "greets the world" do
