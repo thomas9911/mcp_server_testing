@@ -24,7 +24,8 @@ defmodule McpServerTesting.MixProject do
     [
       {:hermes_mcp, "~> 0.13.0"},
       {:plug, "~> 1.18"},
-      {:bandit, "~> 1.7"},
+      {:styler, "~> 1.6", only: [:dev], runtime: false},
+      {:bandit, "~> 1.7"}
     ]
   end
 end

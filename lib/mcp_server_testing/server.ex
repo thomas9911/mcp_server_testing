@@ -21,7 +21,11 @@ defmodule McpServerTesting.Server do
   end
 
   component(McpServerTesting.Tools.Add)
+  component(McpServerTesting.Tools.Divide)
   component(McpServerTesting.Tools.Multiply)
+  component(McpServerTesting.Tools.Negate)
+  component(McpServerTesting.Tools.NthRoot)
+  component(McpServerTesting.Tools.Power)
 
   @impl true
   def init(client_info, frame) do

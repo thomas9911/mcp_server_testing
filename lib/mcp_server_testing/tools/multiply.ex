@@ -4,10 +4,12 @@ defmodule McpServerTesting.Tools.Multiply do
   """
 
   use Hermes.Server.Component, type: :tool
+
   alias Hermes.Server.Response
 
   schema do
-    %{a: {:required, :integer}, b: {:required, :integer}}
+    field(:a, {:either, {:integer, :float}}, required: true)
+    field(:b, {:either, {:integer, :float}}, required: true)
   end
 
   @impl true
